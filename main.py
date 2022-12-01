@@ -17,6 +17,8 @@ from telebot.types import InlineKeyboardButton, InlineKeyboardMarkup
 
 import config
 
+import utils.transport
+import utils.session
 WEBHOOK_HOST = config.host
 WEBHOOK_PORT = 8443  # 443, 80, 88 or 8443 (port needs to be 'open')
 WEBHOOK_LISTEN = "0.0.0.0"  # In some VPS you may need to put here the IP addr.
